@@ -15,7 +15,7 @@
     "gists": "2.0.0",
     "js-beautify": "2.1.0",
     "puppeteer-core": "^26.0.0",
-    "vercel": "69.11.1"
+    "vercel": "69.12.0"
   },
   "devDependencies": {
     "@aero/eslint-config": "^1.0.6",
