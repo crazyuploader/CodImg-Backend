@@ -13,7 +13,7 @@
     "chrome-aws-lambda": "^10.0.0",
     "dotenv": "18.0.10",
     "gists": "2.0.0",
-    "js-beautify": "2.0.3",
+    "js-beautify": "2.1.0",
     "puppeteer-core": "^26.0.0",
     "vercel": "69.11.1"
   },
